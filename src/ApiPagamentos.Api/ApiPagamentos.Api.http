@@ -1,0 +1,23 @@
+@host = http://localhost:5000
+
+### Criar cobranca PIX
+POST {{host}}/api/v1/pagamentos/pix
+Content-Type: application/json
+
+{
+  "valor": 49.90,
+  "descricao": "Pedido 1001",
+  "referenciaExterna": "PEDIDO-1001",
+  "pagador": {
+    "email": "test_user_123@testuser.com",
+    "nome": "Joao",
+    "sobrenome": "Silva",
+    "cpf": "12345678909"
+  }
+}
+
+### Consultar pagamento (troque o ID pelo retornado acima)
+GET {{host}}/api/v1/pagamentos/1234567890
+
+### Health check
+GET {{host}}/health
