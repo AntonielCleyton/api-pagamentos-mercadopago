@@ -1,0 +1,26 @@
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+
+# credenciais
+appsettings.Development.json
+appsettings.Local.json
+.env
+secrets.json
+
+.DS_Store
+Thumbs.db
